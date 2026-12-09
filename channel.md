@@ -1,14 +1,14 @@
 # Channel Register
 
-- Snapshot date: **2026-12-08**
+- Snapshot date: **2026-12-09**
 
 <!-- DAILY_REFRESH_STATUS:START -->
-- Last automated source refresh: **2026-12-08T10:06:20.414809+00:00**
-- Playlist URLs checked: **92**; accessible: **82**; inaccessible: **10**
-- Content failures: black **0**, blank/uniform **0**, stale/unchanging **2**, no decoded video **7**
-- Replacement search: **10** failed URLs; candidates found **17**; URLs refreshed **0**
+- Last automated source refresh: **2026-12-09T10:03:41.967537+00:00**
+- Playlist URLs checked: **92**; accessible: **84**; inaccessible: **8**
+- Content failures: black **0**, blank/uniform **0**, stale/unchanging **2**, no decoded video **6**
+- Replacement search: **8** failed URLs; candidates found **0**; URLs refreshed **0**
 - Register rows checked: **94**; withheld rows reviewed: **2**; identity-review candidates: **1**; withheld probe failures: **0**
-- Safe failures retained without replacement: no replacement **6**, replacement probe failures **4**, unavailable catalogs **0**, source not active **0**
+- Safe failures retained without replacement: no replacement **8**, replacement probe failures **0**, unavailable catalogs **0**, source not active **0**
 - Table statuses updated: **0**; `PUBLISHED` means present in the generated playlist, while reviewed non-published requests are `WITHHELD`.
 - Publication policy: every published playlist URL is VLC-checked first; only exact normalized active-catalog matches that also pass VLC may replace an inaccessible URL.
 <!-- DAILY_REFRESH_STATUS:END -->
