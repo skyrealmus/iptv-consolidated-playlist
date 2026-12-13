@@ -1,14 +1,14 @@
 # Channel Register
 
-- Snapshot date: **2026-12-12**
+- Snapshot date: **2026-12-13**
 
 <!-- DAILY_REFRESH_STATUS:START -->
-- Last automated source refresh: **2026-12-12T13:56:59.755475+00:00**
-- Playlist URLs checked: **92**; accessible: **85**; inaccessible: **7**
-- Content failures: black **0**, blank/uniform **0**, stale/unchanging **0**, no decoded video **6**
-- Replacement search: **7** failed URLs; candidates found **1**; URLs refreshed **0**
-- Register rows checked: **94**; withheld rows reviewed: **2**; identity-review candidates: **1**; withheld probe failures: **0**
-- Safe failures retained without replacement: no replacement **6**, replacement probe failures **1**, unavailable catalogs **0**, source not active **0**
+- Last automated source refresh: **2026-12-13T12:00:58.116968+00:00**
+- Playlist URLs checked: **92**; accessible: **83**; inaccessible: **9**
+- Content failures: black **0**, blank/uniform **0**, stale/unchanging **3**, no decoded video **6**
+- Replacement search: **9** failed URLs; candidates found **8**; URLs refreshed **0**
+- Register rows checked: **94**; withheld rows reviewed: **2**; identity-review candidates: **0**; withheld probe failures: **1**
+- Safe failures retained without replacement: no replacement **6**, replacement probe failures **3**, unavailable catalogs **0**, source not active **0**
 - Table statuses updated: **0**; `PUBLISHED` means present in the generated playlist, while reviewed non-published requests are `WITHHELD`.
 - Publication policy: every published playlist URL is VLC-checked first; only exact normalized active-catalog matches that also pass VLC may replace an inaccessible URL.
 <!-- DAILY_REFRESH_STATUS:END -->
