@@ -1,5 +1,5 @@
 {
-  "tested_at": "2026-12-19T04:12:41.765108+00:00",
+  "tested_at": "2026-12-20T03:56:47.322441+00:00",
   "catalog_health": {
     "tested": 10,
     "http_200": 6,
@@ -58,7 +58,7 @@
     }
   },
   "daily_refresh": {
-    "at": "2026-12-19T04:12:41.765108+00:00",
+    "at": "2026-12-20T03:56:47.322441+00:00",
     "method": "full published playlist VLC preflight with raw-RGB black/blank/stale content gate; failed URLs searched against active assets/sources.txt catalogs; exact normalized matches only",
     "summary": {
       "checked": 92,
@@ -104,7 +104,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1591,
+          "elapsed_ms": 3508,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -137,7 +137,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1657,
+          "elapsed_ms": 3425,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -168,7 +168,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1656,
+          "elapsed_ms": 3214,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -201,7 +201,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1463,
+          "elapsed_ms": 3458,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -234,7 +234,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1284,
+          "elapsed_ms": 3223,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -267,7 +267,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1656,
+          "elapsed_ms": 3428,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -300,7 +300,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 873,
+          "elapsed_ms": 2648,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -333,7 +333,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1617,
+          "elapsed_ms": 2736,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -366,7 +366,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1088,
+          "elapsed_ms": 2481,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -397,7 +397,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1393,
+          "elapsed_ms": 2470,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -428,7 +428,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1500,
+          "elapsed_ms": 2571,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -461,7 +461,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1392,
+          "elapsed_ms": 2429,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -494,7 +494,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1012,
+          "elapsed_ms": 2504,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -527,7 +527,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 772,
+          "elapsed_ms": 2503,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -560,7 +560,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1208,
+          "elapsed_ms": 2486,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -593,7 +593,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1041,
+          "elapsed_ms": 2455,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -626,7 +626,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1197,
+          "elapsed_ms": 2385,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -659,7 +659,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1195,
+          "elapsed_ms": 2362,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -689,7 +689,7 @@
         "candidate_count": 0,
         "probe": {
           "vlc_playback_ok": false,
-          "elapsed_ms": 272,
+          "elapsed_ms": 219,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 0,
           "codec": null,
@@ -721,7 +721,7 @@
         "candidate_count": 0,
         "probe": {
           "vlc_playback_ok": false,
-          "elapsed_ms": 157,
+          "elapsed_ms": 199,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 0,
           "codec": null,
@@ -751,7 +751,7 @@
         "candidate_count": 0,
         "probe": {
           "vlc_playback_ok": false,
-          "elapsed_ms": 151,
+          "elapsed_ms": 173,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 0,
           "codec": null,
@@ -786,7 +786,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 17049,
+          "elapsed_ms": 20690,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 5400000,
           "codec": "h264",
@@ -795,7 +795,7 @@
           "content_sampled_frames": 125,
           "black_frame_fraction": 0.0,
           "blank_frame_fraction": 0.0,
-          "stale_pair_fraction": 0.145,
+          "stale_pair_fraction": 0.847,
           "video_content_ok": true
         }
       }
@@ -817,7 +817,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 845,
+          "elapsed_ms": 1882,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -848,7 +848,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 961,
+          "elapsed_ms": 1734,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -965,7 +965,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 817,
+          "elapsed_ms": 1709,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -996,16 +996,16 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 7509,
+          "elapsed_ms": 10376,
           "vlc_binary": "cvlc",
-          "vlc_output_bytes": 4363200,
+          "vlc_output_bytes": 2635200,
           "codec": "h264",
           "resolution": "1280x720",
           "content_sample_resolution": "160x90",
-          "content_sampled_frames": 101,
+          "content_sampled_frames": 61,
           "black_frame_fraction": 0.0,
           "blank_frame_fraction": 0.0,
-          "stale_pair_fraction": 0.42,
+          "stale_pair_fraction": 0.283,
           "video_content_ok": true
         }
       }
@@ -1027,7 +1027,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 5688,
+          "elapsed_ms": 5291,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 5443200,
           "codec": "h264",
@@ -1036,7 +1036,7 @@
           "content_sampled_frames": 126,
           "black_frame_fraction": 0.0,
           "blank_frame_fraction": 0.0,
-          "stale_pair_fraction": 0.88,
+          "stale_pair_fraction": 0.632,
           "video_content_ok": true
         }
       }
@@ -1058,16 +1058,16 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1710,
+          "elapsed_ms": 6141,
           "vlc_binary": "cvlc",
-          "vlc_output_bytes": 5529600,
+          "vlc_output_bytes": 6307200,
           "codec": "h264",
           "resolution": "1920x1080",
           "content_sample_resolution": "160x90",
-          "content_sampled_frames": 128,
+          "content_sampled_frames": 146,
           "black_frame_fraction": 0.0,
           "blank_frame_fraction": 0.0,
-          "stale_pair_fraction": 0.882,
+          "stale_pair_fraction": 0.145,
           "video_content_ok": true
         }
       }
@@ -1091,7 +1091,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 899,
+          "elapsed_ms": 1623,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1124,7 +1124,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1019,
+          "elapsed_ms": 1572,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1157,7 +1157,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 655,
+          "elapsed_ms": 1653,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1190,7 +1190,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 715,
+          "elapsed_ms": 1539,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1221,7 +1221,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 891,
+          "elapsed_ms": 1614,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1252,7 +1252,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 640,
+          "elapsed_ms": 1551,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1285,7 +1285,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 648,
+          "elapsed_ms": 1505,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1318,16 +1318,16 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 2986,
+          "elapsed_ms": 4821,
           "vlc_binary": "cvlc",
-          "vlc_output_bytes": 5907647,
+          "vlc_output_bytes": 5045268,
           "codec": "h264",
           "resolution": "1920x1080",
           "content_sample_resolution": "160x90",
-          "content_sampled_frames": 136,
+          "content_sampled_frames": 116,
           "black_frame_fraction": 0.0,
           "blank_frame_fraction": 0.0,
-          "stale_pair_fraction": 0.6,
+          "stale_pair_fraction": 0.313,
           "video_content_ok": true
         }
       }
@@ -1351,7 +1351,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 655,
+          "elapsed_ms": 1511,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1384,7 +1384,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 653,
+          "elapsed_ms": 1337,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1417,7 +1417,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 649,
+          "elapsed_ms": 1789,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1450,7 +1450,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 645,
+          "elapsed_ms": 1533,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1483,7 +1483,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 882,
+          "elapsed_ms": 1488,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1516,7 +1516,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1085,
+          "elapsed_ms": 1895,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1549,7 +1549,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 753,
+          "elapsed_ms": 1851,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1579,7 +1579,7 @@
         "candidate_count": 0,
         "probe": {
           "vlc_playback_ok": false,
-          "elapsed_ms": 345,
+          "elapsed_ms": 1087,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 0,
           "codec": null,
@@ -1614,7 +1614,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1213,
+          "elapsed_ms": 1529,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1645,7 +1645,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1102,
+          "elapsed_ms": 1316,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1676,7 +1676,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1036,
+          "elapsed_ms": 1412,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1707,7 +1707,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1078,
+          "elapsed_ms": 1654,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1740,7 +1740,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1134,
+          "elapsed_ms": 1636,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1773,7 +1773,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 994,
+          "elapsed_ms": 1851,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1806,7 +1806,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1055,
+          "elapsed_ms": 1543,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1837,7 +1837,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 2141,
+          "elapsed_ms": 1809,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1868,7 +1868,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 696,
+          "elapsed_ms": 2028,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1901,7 +1901,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1123,
+          "elapsed_ms": 1795,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1932,7 +1932,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1150,
+          "elapsed_ms": 1598,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1963,7 +1963,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1106,
+          "elapsed_ms": 1461,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -1997,13 +1997,13 @@
         ],
         "probe": {
           "vlc_playback_ok": false,
-          "elapsed_ms": 19929,
+          "elapsed_ms": 20117,
           "probe_error": "HTTPError: HTTP Error 522: <none>"
         },
         "replacement_probe": {
           "vlc_playback_ok": false,
-          "elapsed_ms": 19649,
-          "probe_error": "HTTPError: HTTP Error 522: <none>"
+          "elapsed_ms": 20046,
+          "probe_error": "TimeoutError: The read operation timed out"
         }
       }
     },
@@ -2024,7 +2024,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1010,
+          "elapsed_ms": 1416,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2054,7 +2054,7 @@
         "candidate_count": 0,
         "probe": {
           "vlc_playback_ok": false,
-          "elapsed_ms": 286,
+          "elapsed_ms": 501,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 0,
           "codec": null,
@@ -2087,7 +2087,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 933,
+          "elapsed_ms": 1829,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2120,7 +2120,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1023,
+          "elapsed_ms": 1861,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2153,7 +2153,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 838,
+          "elapsed_ms": 1573,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2186,7 +2186,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1117,
+          "elapsed_ms": 1383,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2217,7 +2217,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 996,
+          "elapsed_ms": 1234,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2248,7 +2248,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 8701,
+          "elapsed_ms": 9213,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 12960000,
           "codec": "h264",
@@ -2257,7 +2257,7 @@
           "content_sampled_frames": 300,
           "black_frame_fraction": 0.0,
           "blank_frame_fraction": 0.0,
-          "stale_pair_fraction": 0.87,
+          "stale_pair_fraction": 0.686,
           "video_content_ok": true
         }
       }
@@ -2279,7 +2279,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 932,
+          "elapsed_ms": 1354,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2312,7 +2312,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 975,
+          "elapsed_ms": 1204,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2345,7 +2345,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 926,
+          "elapsed_ms": 1885,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2376,7 +2376,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 925,
+          "elapsed_ms": 1939,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2407,7 +2407,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 825,
+          "elapsed_ms": 1684,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2440,16 +2440,16 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 3982,
+          "elapsed_ms": 2511,
           "vlc_binary": "cvlc",
-          "vlc_output_bytes": 5097600,
+          "vlc_output_bytes": 4924800,
           "codec": "h264",
           "resolution": "640x360",
           "content_sample_resolution": "160x90",
-          "content_sampled_frames": 118,
+          "content_sampled_frames": 114,
           "black_frame_fraction": 0.0,
           "blank_frame_fraction": 0.0,
-          "stale_pair_fraction": 0.59,
+          "stale_pair_fraction": 0.531,
           "video_content_ok": true
         }
       }
@@ -2473,7 +2473,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 766,
+          "elapsed_ms": 1637,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2506,7 +2506,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 822,
+          "elapsed_ms": 1566,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2539,7 +2539,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 741,
+          "elapsed_ms": 1604,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2572,7 +2572,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 836,
+          "elapsed_ms": 1551,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2603,7 +2603,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 772,
+          "elapsed_ms": 1608,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2636,7 +2636,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 794,
+          "elapsed_ms": 1713,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2669,7 +2669,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 794,
+          "elapsed_ms": 1394,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2702,7 +2702,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1127,
+          "elapsed_ms": 1766,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2735,7 +2735,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1048,
+          "elapsed_ms": 1784,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2768,7 +2768,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 2583,
+          "elapsed_ms": 2073,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2801,7 +2801,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1037,
+          "elapsed_ms": 1877,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2834,7 +2834,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 928,
+          "elapsed_ms": 1682,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2867,7 +2867,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 849,
+          "elapsed_ms": 1495,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2898,7 +2898,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1053,
+          "elapsed_ms": 1734,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2929,7 +2929,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1413,
+          "elapsed_ms": 1543,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2960,7 +2960,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1342,
+          "elapsed_ms": 1379,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -2991,7 +2991,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 801,
+          "elapsed_ms": 1641,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -3022,7 +3022,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 828,
+          "elapsed_ms": 1447,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -3050,7 +3050,7 @@
         "candidate_count": 0,
         "probe": {
           "vlc_playback_ok": false,
-          "elapsed_ms": 364,
+          "elapsed_ms": 1160,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 0,
           "codec": null,
@@ -3083,7 +3083,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 886,
+          "elapsed_ms": 1279,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -3114,7 +3114,7 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 790,
+          "elapsed_ms": 1542,
           "vlc_binary": "cvlc",
           "vlc_output_bytes": 4147200,
           "codec": "h264",
@@ -3139,16 +3139,16 @@
         ],
         "probe": {
           "vlc_playback_ok": true,
-          "elapsed_ms": 1472,
+          "elapsed_ms": 1189,
           "vlc_binary": "cvlc",
-          "vlc_output_bytes": 11707200,
+          "vlc_output_bytes": 6436800,
           "codec": "h264",
           "resolution": "1920x1080",
           "content_sample_resolution": "160x90",
-          "content_sampled_frames": 271,
+          "content_sampled_frames": 149,
           "black_frame_fraction": 0.0,
           "blank_frame_fraction": 0.0,
-          "stale_pair_fraction": 0.556,
+          "stale_pair_fraction": 0.676,
           "video_content_ok": true
         }
       }

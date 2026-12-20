@@ -1,9 +1,9 @@
 # Channel Register
 
-- Snapshot date: **2026-12-19**
+- Snapshot date: **2026-12-20**
 
 <!-- DAILY_REFRESH_STATUS:START -->
-- Last automated source refresh: **2026-12-19T04:12:41.765108+00:00**
+- Last automated source refresh: **2026-12-20T03:56:47.322441+00:00**
 - Playlist URLs checked: **92**; accessible: **85**; inaccessible: **7**
 - Content failures: black **0**, blank/uniform **0**, stale/unchanging **0**, no decoded video **6**
 - Replacement search: **7** failed URLs; candidates found **2**; URLs refreshed **0**
